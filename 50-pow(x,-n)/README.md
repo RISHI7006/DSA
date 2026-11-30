@@ -45,4 +45,4 @@
 
 ---
 
-**My Solution:** [50-Pow(x,-n).cpp](./50-Pow(x,-n).cpp)
+**My Solution:** [50-Pow(x,-n).java](./50-Pow(x,-n).java)
