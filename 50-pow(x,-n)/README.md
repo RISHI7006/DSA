@@ -45,4 +45,4 @@
 
 ---
 
-**My Solution:** [50-Pow(x,-n).java](./50-Pow(x,-n).java)
+**My Solution:** [50-Pow(x,-n).py](./50-Pow(x,-n).py)
