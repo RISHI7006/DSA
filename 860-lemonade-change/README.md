@@ -48,4 +48,4 @@ Since not every customer received the correct change, the answer is false.
 
 ---
 
-**My Solution:** [860-Lemonade-Change.cpp](./860-Lemonade-Change.cpp)
+**My Solution:** [860-Lemonade-Change.py](./860-Lemonade-Change.py)
