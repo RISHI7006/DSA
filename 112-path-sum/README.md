@@ -50,4 +50,4 @@ There is no root-to-leaf path with sum = 5.
 
 ---
 
-**My Solution:** [112-Path-Sum.cpp](./112-Path-Sum.cpp)
+**My Solution:** [112-Path-Sum.java](./112-Path-Sum.java)
