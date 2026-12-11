@@ -39,4 +39,4 @@ Note that combinations are unordered, i.e., [1,2] and [2,1] are considered to be
 
 ---
 
-**My Solution:** [77-Combinations.cpp](./77-Combinations.cpp)
+**My Solution:** [77-Combinations.java](./77-Combinations.java)
