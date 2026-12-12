@@ -36,4 +36,4 @@
 
 ---
 
-**My Solution:** [42-Trapping-Rain-Water.cpp](./42-Trapping-Rain-Water.cpp)
+**My Solution:** [42-Trapping-Rain-Water.java](./42-Trapping-Rain-Water.java)
