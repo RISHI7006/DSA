@@ -36,4 +36,4 @@
 
 ---
 
-**My Solution:** [42-Trapping-Rain-Water.py](./42-Trapping-Rain-Water.py)
+**My Solution:** [42-Trapping-Rain-Water.cpp](./42-Trapping-Rain-Water.cpp)
