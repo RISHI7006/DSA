@@ -55,4 +55,4 @@
 
 ---
 
-**My Solution:** [167-Two-Sum-II---Input-Array-Is-Sorted.java](./167-Two-Sum-II---Input-Array-Is-Sorted.java)
+**My Solution:** [167-Two-Sum-II---Input-Array-Is-Sorted.cpp](./167-Two-Sum-II---Input-Array-Is-Sorted.cpp)
