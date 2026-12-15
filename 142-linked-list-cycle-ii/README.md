@@ -52,4 +52,4 @@
 
 ---
 
-**My Solution:** [142-Linked-List-Cycle-II.py](./142-Linked-List-Cycle-II.py)
+**My Solution:** [142-Linked-List-Cycle-II.java](./142-Linked-List-Cycle-II.java)
