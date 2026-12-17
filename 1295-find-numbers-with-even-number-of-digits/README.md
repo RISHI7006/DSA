@@ -43,4 +43,4 @@ Only 1771 contains an even number of digits.
 
 ---
 
-**My Solution:** [1295-Find-Numbers-with-Even-Number-of-Digits.java](./1295-Find-Numbers-with-Even-Number-of-Digits.java)
+**My Solution:** [1295-Find-Numbers-with-Even-Number-of-Digits.py](./1295-Find-Numbers-with-Even-Number-of-Digits.py)
