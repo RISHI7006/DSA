@@ -41,4 +41,4 @@
 
 ---
 
-**My Solution:** [226-Invert-Binary-Tree.py](./226-Invert-Binary-Tree.py)
+**My Solution:** [226-Invert-Binary-Tree.java](./226-Invert-Binary-Tree.java)
