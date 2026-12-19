@@ -41,4 +41,4 @@
 
 ---
 
-**My Solution:** [226-Invert-Binary-Tree.java](./226-Invert-Binary-Tree.java)
+**My Solution:** [226-Invert-Binary-Tree.cpp](./226-Invert-Binary-Tree.cpp)
