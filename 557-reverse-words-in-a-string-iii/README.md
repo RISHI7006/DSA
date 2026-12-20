@@ -37,4 +37,4 @@
 
 ---
 
-**My Solution:** [557-Reverse-Words-in-a-String-III.cpp](./557-Reverse-Words-in-a-String-III.cpp)
+**My Solution:** [557-Reverse-Words-in-a-String-III.java](./557-Reverse-Words-in-a-String-III.java)
