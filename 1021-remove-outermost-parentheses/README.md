@@ -61,4 +61,4 @@ After removing outer parentheses of each part, this is &quot;&quot; + &quot;&quo
 
 ---
 
-**My Solution:** [1021-Remove-Outermost-Parentheses.py](./1021-Remove-Outermost-Parentheses.py)
+**My Solution:** [1021-Remove-Outermost-Parentheses.java](./1021-Remove-Outermost-Parentheses.java)
