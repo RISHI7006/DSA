@@ -38,4 +38,4 @@ Bolded numbers were flipped from 0 to 1. The longest subarray is underlined.
 
 ---
 
-**My Solution:** [1004-Max-Consecutive-Ones-III.py](./1004-Max-Consecutive-Ones-III.py)
+**My Solution:** [1004-Max-Consecutive-Ones-III.java](./1004-Max-Consecutive-Ones-III.java)
