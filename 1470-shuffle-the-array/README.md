@@ -44,4 +44,4 @@
 
 ---
 
-**My Solution:** [1470-Shuffle-the-Array.java](./1470-Shuffle-the-Array.java)
+**My Solution:** [1470-Shuffle-the-Array.py](./1470-Shuffle-the-Array.py)
