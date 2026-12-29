@@ -5,7 +5,7 @@ public:
         long long right=num;
 
         while (left<=right){
-            long long mid=(left+right) / 2;
+            long long mid=left + (right - left) / 2;
             long long square=mid*mid;
 
             if(square==num){
