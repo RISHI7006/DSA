@@ -39,4 +39,4 @@
 
 ---
 
-**My Solution:** [367-Valid-Perfect-Square.py](./367-Valid-Perfect-Square.py)
+**My Solution:** [367-Valid-Perfect-Square.cpp](./367-Valid-Perfect-Square.cpp)
