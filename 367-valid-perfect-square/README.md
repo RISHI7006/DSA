@@ -39,4 +39,4 @@
 
 ---
 
-**My Solution:** [367-Valid-Perfect-Square.cpp](./367-Valid-Perfect-Square.cpp)
+**My Solution:** [367-Valid-Perfect-Square.java](./367-Valid-Perfect-Square.java)
