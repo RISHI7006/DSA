@@ -40,4 +40,4 @@
 
 ---
 
-**My Solution:** [647-Palindromic-Substrings.py](./647-Palindromic-Substrings.py)
+**My Solution:** [647-Palindromic-Substrings.java](./647-Palindromic-Substrings.java)
