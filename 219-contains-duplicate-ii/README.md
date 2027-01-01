@@ -42,4 +42,4 @@
 
 ---
 
-**My Solution:** [219-Contains-Duplicate-II.cpp](./219-Contains-Duplicate-II.cpp)
+**My Solution:** [219-Contains-Duplicate-II.java](./219-Contains-Duplicate-II.java)
